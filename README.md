@@ -15,7 +15,7 @@ DevPulse analyzes any GitHub developer profile using the GitHub REST API and gen
 - 🤖 **AI Report Generation** — Llama 3.3 70B generates developer score, career fit, strengths and improvements
 - 📊 **Interactive Dashboard** — Visual stats with language bars and commit heatmap
 - 💾 **Smart Caching** — Spring Cache prevents redundant GitHub API calls
-- 🗄️ **Dual Database** — H2 for development, MySQL for production via Spring profiles
+- 🗄️ **Smart Storage** — AI reports saved to H2 database, GitHub profiles cached in memory via Spring Cache
 - 🎨 **Premium Dark UI** — Built with React, TailwindCSS and Framer Motion
 
 ---
@@ -29,8 +29,7 @@ DevPulse analyzes any GitHub developer profile using the GitHub REST API and gen
 | Spring Data JPA | Database ORM |
 | Spring WebClient | Async HTTP calls to GitHub API |
 | Spring Cache | API response caching |
-| H2 Database | In-memory DB for development |
-| MySQL | Production database |
+| H2 Database | Stores AI generated reports
 | Groq API (Llama 3.3 70B) | AI report generation |
 | Lombok | Boilerplate reduction |
 
@@ -59,7 +58,7 @@ cd backend
 ```
 Add your keys in `src/main/resources/application.properties`:
 ```properties
-github.api.token=https://api.github.com
+github.api.token=your_github_token_here
 groq.api.key=your_groq_api_key_here
 ```
 Run:
