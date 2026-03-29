@@ -1,5 +1,15 @@
 # DevPulse ⚡
 > AI-Powered GitHub Developer Analyzer — Get an intelligent developer report card for any GitHub profile in seconds.
+> ## 📸 Screenshots
+
+### Home Page
+![Home](screenshots/DP P1.png)
+
+### Dashboard
+![Dashboard](screenshots/DP P2.png)
+
+### AI Report
+![Report](screenshots/DP P3.png)
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6db33f?style=for-the-badge&logo=springboot)
 ![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&logo=react)
