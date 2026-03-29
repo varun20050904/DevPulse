@@ -3,13 +3,13 @@
 > ## 📸 Screenshots
 
 ### Home Page
-![Home](screenshots/DP P1.png)
+![Home](screenshot/DP P1.png)
 
 ### Dashboard
-![Dashboard](screenshots/DP P2.png)
+![Dashboard](screenshot/DP P2.png)
 
 ### AI Report
-![Report](screenshots/DP P3.png)
+![Report](screenshot/DP P3.png)
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6db33f?style=for-the-badge&logo=springboot)
 ![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&logo=react)
