@@ -1,0 +1,9 @@
+{
+  "java.project.sourcePaths": [],
+  "java.autobuild.enabled": false,
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "files.exclude": {
+    "backend/**/*.class": true,
+    "backend/target": true
+  }
+}

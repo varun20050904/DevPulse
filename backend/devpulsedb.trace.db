@@ -1,0 +1,24 @@
+2026-03-26 16:57:41.517462+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 16:58:23.858181+05:30 jdbc[5]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 16:59:07.308688+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 17:16:07.107216+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 17:16:50.215083+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 17:20:35.707440+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 17:23:45.261104+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
+2026-03-26 17:27:33.243458+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLTimeoutException: Timeout trying to lock table {0}; SQL statement:
+insert into users (avatar_url,bio,created_at,followers,following,github_username,last_fetched_at,location,name,public_repos,id) values (?,?,?,?,?,?,?,?,?,?,default) [50200-232]
